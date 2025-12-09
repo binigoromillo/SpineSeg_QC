@@ -1,0 +1,7 @@
+README.md
+setup.py
+src/SpineSeg_QC.egg-info/PKG-INFO
+src/SpineSeg_QC.egg-info/SOURCES.txt
+src/SpineSeg_QC.egg-info/dependency_links.txt
+src/SpineSeg_QC.egg-info/requires.txt
+src/SpineSeg_QC.egg-info/top_level.txt

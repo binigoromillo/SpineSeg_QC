@@ -1,0 +1,10 @@
+{
+  "mode": "async",
+  "containerId": "9ecf7a24-06f5-43fd-b08c-17435f2bf987",
+  "containerType": "run",
+  "structureVersion": 3,
+  "os": "Linux-5.15.0-138-generic-x86_64-with-glibc2.31",
+  "pythonVersion": "3.9.22 | packaged by conda-forge | (main, Apr 14 2025, 23:35:59) \n[GCC 13.3.0]",
+  "neptuneClientVersion": "1.14.0",
+  "createdAt": "2025-05-01T22:44:06.065450+00:00"
+}

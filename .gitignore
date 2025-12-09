@@ -1,0 +1,6 @@
+.logs
+.notebooks
+
+*.npy
+
+TotalSegmentator/

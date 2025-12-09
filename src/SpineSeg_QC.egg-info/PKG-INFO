@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: SpineSeg_QC
+Version: 0.0.1
+Home-page: https://github.com/binigoromillo/SpineSeg_QC
+Author: Blanca Inigo
+Author-email: binigo1@jhu.edu
+Requires-Dist: torch

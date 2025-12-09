@@ -1,0 +1,18 @@
+n_classes: 1
+input_channels: 25
+train_csv: /home/blanca/spine_project/SpineSeg_QC/data/train.csv #/home/blanca/spine_project/SpineSeg_QC/data/train.csv
+val_csv: /home/blanca/spine_project/SpineSeg_QC/data/val.csv #/home/blanca/spine_project/SpineSeg_QC/data/val.csv
+test_csv: /home/blanca/spine_project/SpineSeg_QC/data/val.csv
+stats: /home/blanca/spine_project/SpineSeg_QC/logs/stats.json
+unet_weights: /home/blanca/spine_project/anatomix/model-weights/anatomix.pth
+pretrained_weights: # /data/blanca/SpineSeg_QC/checkpoints/model_best.pth
+save_checkpoint_dir: /data/blanca/SpineSeg_QC/checkpoints
+target_size: 192
+batch_size: 2
+num_workers: 8
+num_epochs: 500
+lr: 0.01
+device: cuda:1
+weight_decay: 0.0001
+warmup_percentage: 0.1
+grad_accumulation_steps: 4
